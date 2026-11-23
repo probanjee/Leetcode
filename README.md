@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/probanjee/Leetcode/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/probanjee/Leetcode/tree/master/0282-expression-add-operators) |
 | [0292-nim-game](https://github.com/probanjee/Leetcode/tree/master/0292-nim-game) |
+| [0313-super-ugly-number](https://github.com/probanjee/Leetcode/tree/master/0313-super-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/probanjee/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/probanjee/Leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/probanjee/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -542,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0307-range-sum-query-mutable](https://github.com/probanjee/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/probanjee/Leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/probanjee/Leetcode/tree/master/0312-burst-balloons) |
+| [0313-super-ugly-number](https://github.com/probanjee/Leetcode/tree/master/0313-super-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/probanjee/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/probanjee/Leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/probanjee/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -660,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/probanjee/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/probanjee/Leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/probanjee/Leetcode/tree/master/0312-burst-balloons) |
+| [0313-super-ugly-number](https://github.com/probanjee/Leetcode/tree/master/0313-super-ugly-number) |
 | [0486-predict-the-winner](https://github.com/probanjee/Leetcode/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/probanjee/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0799-champagne-tower](https://github.com/probanjee/Leetcode/tree/master/0799-champagne-tower) |
