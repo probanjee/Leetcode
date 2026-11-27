@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/probanjee/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0307-range-sum-query-mutable](https://github.com/probanjee/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0324-wiggle-sort-ii](https://github.com/probanjee/Leetcode/tree/master/0324-wiggle-sort-ii) |
+| [0327-count-of-range-sum](https://github.com/probanjee/Leetcode/tree/master/0327-count-of-range-sum) |
 | [0761-special-binary-string](https://github.com/probanjee/Leetcode/tree/master/0761-special-binary-string) |
 | [3721-longest-balanced-subarray-ii](https://github.com/probanjee/Leetcode/tree/master/3721-longest-balanced-subarray-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/probanjee/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -556,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0321-create-maximum-number](https://github.com/probanjee/Leetcode/tree/master/0321-create-maximum-number) |
 | [0322-coin-change](https://github.com/probanjee/Leetcode/tree/master/0322-coin-change) |
 | [0324-wiggle-sort-ii](https://github.com/probanjee/Leetcode/tree/master/0324-wiggle-sort-ii) |
+| [0327-count-of-range-sum](https://github.com/probanjee/Leetcode/tree/master/0327-count-of-range-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/probanjee/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/probanjee/Leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/probanjee/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -624,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/probanjee/Leetcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/probanjee/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/probanjee/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0327-count-of-range-sum](https://github.com/probanjee/Leetcode/tree/master/0327-count-of-range-sum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/probanjee/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/probanjee/Leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3161-block-placement-queries](https://github.com/probanjee/Leetcode/tree/master/3161-block-placement-queries) |
@@ -727,6 +730,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0218-the-skyline-problem](https://github.com/probanjee/Leetcode/tree/master/0218-the-skyline-problem) |
 | [0307-range-sum-query-mutable](https://github.com/probanjee/Leetcode/tree/master/0307-range-sum-query-mutable) |
+| [0327-count-of-range-sum](https://github.com/probanjee/Leetcode/tree/master/0327-count-of-range-sum) |
 | [3161-block-placement-queries](https://github.com/probanjee/Leetcode/tree/master/3161-block-placement-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/probanjee/Leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3721-longest-balanced-subarray-ii](https://github.com/probanjee/Leetcode/tree/master/3721-longest-balanced-subarray-ii) |
@@ -947,6 +951,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/probanjee/Leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/probanjee/Leetcode/tree/master/0148-sort-list) |
+| [0327-count-of-range-sum](https://github.com/probanjee/Leetcode/tree/master/0327-count-of-range-sum) |
 ## String Matching
 |  |
 | ------- |
@@ -1087,6 +1092,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0218-the-skyline-problem](https://github.com/probanjee/Leetcode/tree/master/0218-the-skyline-problem) |
 | [0307-range-sum-query-mutable](https://github.com/probanjee/Leetcode/tree/master/0307-range-sum-query-mutable) |
+| [0327-count-of-range-sum](https://github.com/probanjee/Leetcode/tree/master/0327-count-of-range-sum) |
 | [3161-block-placement-queries](https://github.com/probanjee/Leetcode/tree/master/3161-block-placement-queries) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/probanjee/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Sweep Line
@@ -1098,6 +1104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0218-the-skyline-problem](https://github.com/probanjee/Leetcode/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/probanjee/Leetcode/tree/master/0220-contains-duplicate-iii) |
+| [0327-count-of-range-sum](https://github.com/probanjee/Leetcode/tree/master/0327-count-of-range-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/probanjee/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3161-block-placement-queries](https://github.com/probanjee/Leetcode/tree/master/3161-block-placement-queries) |
 ## Queue
@@ -1183,4 +1190,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/probanjee/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Treap
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/probanjee/Leetcode/tree/master/0327-count-of-range-sum) |
 <!---LeetCode Topics End-->
