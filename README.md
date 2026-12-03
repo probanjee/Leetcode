@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0313-super-ugly-number](https://github.com/probanjee/Leetcode/tree/master/0313-super-ugly-number) |
 | [0319-bulb-switcher](https://github.com/probanjee/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/probanjee/Leetcode/tree/master/0326-power-of-three) |
+| [0335-self-crossing](https://github.com/probanjee/Leetcode/tree/master/0335-self-crossing) |
 | [0343-integer-break](https://github.com/probanjee/Leetcode/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/probanjee/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/probanjee/Leetcode/tree/master/0375-guess-number-higher-or-lower-ii) |
@@ -587,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0330-patching-array](https://github.com/probanjee/Leetcode/tree/master/0330-patching-array) |
 | [0332-reconstruct-itinerary](https://github.com/probanjee/Leetcode/tree/master/0332-reconstruct-itinerary) |
 | [0334-increasing-triplet-subsequence](https://github.com/probanjee/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
+| [0335-self-crossing](https://github.com/probanjee/Leetcode/tree/master/0335-self-crossing) |
 | [0354-russian-doll-envelopes](https://github.com/probanjee/Leetcode/tree/master/0354-russian-doll-envelopes) |
 | [0376-wiggle-subsequence](https://github.com/probanjee/Leetcode/tree/master/0376-wiggle-subsequence) |
 | [0377-combination-sum-iv](https://github.com/probanjee/Leetcode/tree/master/0377-combination-sum-iv) |
@@ -1147,6 +1149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/probanjee/Leetcode/tree/master/0149-max-points-on-a-line) |
 | [0223-rectangle-area](https://github.com/probanjee/Leetcode/tree/master/0223-rectangle-area) |
+| [0335-self-crossing](https://github.com/probanjee/Leetcode/tree/master/0335-self-crossing) |
 ## Bucket Sort
 |  |
 | ------- |
