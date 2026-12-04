@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/probanjee/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/probanjee/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0338-counting-bits](https://github.com/probanjee/Leetcode/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/probanjee/Leetcode/tree/master/0342-power-of-four) |
 | [0397-integer-replacement](https://github.com/probanjee/Leetcode/tree/master/0397-integer-replacement) |
 | [0693-binary-number-with-alternating-bits](https://github.com/probanjee/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/probanjee/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/probanjee/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/probanjee/Leetcode/tree/master/0326-power-of-three) |
 | [0335-self-crossing](https://github.com/probanjee/Leetcode/tree/master/0335-self-crossing) |
+| [0342-power-of-four](https://github.com/probanjee/Leetcode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/probanjee/Leetcode/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/probanjee/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/probanjee/Leetcode/tree/master/0375-guess-number-higher-or-lower-ii) |
@@ -964,6 +966,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/probanjee/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0273-integer-to-english-words](https://github.com/probanjee/Leetcode/tree/master/0273-integer-to-english-words) |
 | [0326-power-of-three](https://github.com/probanjee/Leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/probanjee/Leetcode/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/probanjee/Leetcode/tree/master/0486-predict-the-winner) |
 ## Sliding Window
 |  |
