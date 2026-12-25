@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/probanjee/Leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/probanjee/Leetcode/tree/master/0342-power-of-four) |
 | [0397-integer-replacement](https://github.com/probanjee/Leetcode/tree/master/0397-integer-replacement) |
+| [0672-bulb-switcher-ii](https://github.com/probanjee/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/probanjee/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/probanjee/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/probanjee/Leetcode/tree/master/0868-binary-gap) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0458-poor-pigs](https://github.com/probanjee/Leetcode/tree/master/0458-poor-pigs) |
 | [0486-predict-the-winner](https://github.com/probanjee/Leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/probanjee/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/probanjee/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/probanjee/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0877-stone-game](https://github.com/probanjee/Leetcode/tree/master/0877-stone-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/probanjee/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -455,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0332-reconstruct-itinerary](https://github.com/probanjee/Leetcode/tree/master/0332-reconstruct-itinerary) |
 | [0337-house-robber-iii](https://github.com/probanjee/Leetcode/tree/master/0337-house-robber-iii) |
 | [0341-flatten-nested-list-iterator](https://github.com/probanjee/Leetcode/tree/master/0341-flatten-nested-list-iterator) |
+| [0672-bulb-switcher-ii](https://github.com/probanjee/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/probanjee/Leetcode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/probanjee/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/probanjee/Leetcode/tree/master/1254-number-of-closed-islands) |
@@ -906,6 +909,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0310-minimum-height-trees](https://github.com/probanjee/Leetcode/tree/master/0310-minimum-height-trees) |
 | [0322-coin-change](https://github.com/probanjee/Leetcode/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/probanjee/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/probanjee/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/probanjee/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/probanjee/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/probanjee/Leetcode/tree/master/1267-count-servers-that-communicate) |
